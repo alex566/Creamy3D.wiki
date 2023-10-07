@@ -1,4 +1,4 @@
-# Add a model into your scene
+## Add a model into your scene
 
 ```Swift
 CreamyView {
@@ -8,7 +8,7 @@ CreamyView {
 }
 ```
 
-# Combine multiple materials
+## Combine multiple materials
 
 ```Swift
 CreamyView {
